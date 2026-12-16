@@ -12,8 +12,9 @@
 
 [![Rust](https://img.shields.io/badge/Rust-2021-orange?logo=rust)](https://www.rust-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Security](https://img.shields.io/badge/Security-Policy-blue)](SECURITY.md)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)]()
-[![CI](https://github.com/yourusername/ProxyLog/actions/workflows/ci.yml/badge.svg)](https://github.com/yourusername/ProxyLog/actions)
+[![CI](https://github.com/cokovali10-sketch/ProxyLog/actions/workflows/ci.yml/badge.svg)](https://github.com/cokovali10-sketch/ProxyLog/actions)
 
 ```
  ____                              _____ _
@@ -82,7 +83,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ProxyLog.git
+git clone https://github.com/cokovali10-sketch/ProxyLog.git
 cd ProxyLog
 
 # Build in release mode
